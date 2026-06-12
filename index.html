@@ -26,11 +26,37 @@
       align-items: center;
       gap: 32px;
     }
+
+    .big-btn {
+      background: linear-gradient(135deg, #ff6ec7, #ff4757);
+      color: white;
+      border: none;
+      border-radius: 50px;
+      padding: 20px 56px;
+      font-size: 24px;
+      font-weight: 900;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      cursor: pointer;
+      box-shadow: 0 8px 30px rgba(255, 71, 87, 0.5);
+      transition: transform 0.1s ease, box-shadow 0.1s ease;
+    }
+
+    .big-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 40px rgba(255, 71, 87, 0.65);
+    }
+
+    .big-btn:active {
+      transform: translateY(0);
+      box-shadow: 0 4px 16px rgba(255, 71, 87, 0.4);
+    }
   </style>
 </head>
 <body>
   <div class="container">
-    <!-- button and response go here -->
+    <button class="big-btn" id="helloBtn">🎉 PRESS ME</button>
+    <!-- response goes here -->
   </div>
   <script>
     // behavior goes here

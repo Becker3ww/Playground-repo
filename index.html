@@ -51,12 +51,46 @@
       transform: translateY(0);
       box-shadow: 0 4px 16px rgba(255, 71, 87, 0.4);
     }
+
+    .response {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      visibility: hidden;
+      opacity: 0;
+    }
+
+    .response.visible {
+      visibility: visible;
+    }
+
+    .hello-text {
+      color: #ff6ec7;
+      font-size: 36px;
+      font-weight: 800;
+      opacity: 0;
+    }
+
+    .kermit {
+      border-radius: 16px;
+      opacity: 0;
+      display: block;
+    }
   </style>
 </head>
 <body>
   <div class="container">
     <button class="big-btn" id="helloBtn">🎉 PRESS ME</button>
-    <!-- response goes here -->
+    <div class="response" id="response">
+      <p class="hello-text">hello Mel 👋</p>
+      <img
+        class="kermit"
+        src="https://media.giphy.com/media/MaEENvEIReQjO8x9RT/giphy.gif"
+        alt="Kermit the Frog flailing arms excitedly"
+        width="320"
+      >
+    </div>
   </div>
   <script>
     // behavior goes here
